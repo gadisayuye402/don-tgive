@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>LOGIN</h1>
+
+    <input type="text" id="loginname" placeholder="Enter Name"><br><br>
+
+    <input type="password" id="loginpass" placeholder="Enter Password"><br><br>
+
+    <button onclick="login()">Login</button>
+
+</div>
+
+<script>
+
+function login(){
+
+    var name = document.getElementById("loginname").value;
+    var pass = document.getElementById("loginpass").value;
+
+    var savedname = localStorage.getItem("username");
+    var savedpass = localStorage.getItem("password");
+
+    if(name == savedname && pass == savedpass){
+
+        alert("Successfully Login");
+
+        window.location.href="dashboard.html";
+
+    }
+
+    else{
+
+        alert("Something is wrong try again");
+
+    }
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    padding:0;
+
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    height:100vh;
+
+    font-family:Arial;
+}
+
+.container{
+    text-align:center;
+    padding-top:120px;
+}
+
+h1{
+    color:white;
+    font-size:50px;
+    text-shadow:3px 3px 8px black;
+    margin-bottom:40px;
+}
+
+button{
+    padding:15px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin:10px;
+}
+
+input{
+    width:250px;
+    padding:12px;
+    font-size:18px;
+    border-radius:8px;
+    border:none;
+}
